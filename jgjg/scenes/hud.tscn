@@ -1,0 +1,175 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="BlueName" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 12.0
+offset_right = 320.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 20
+text = "УЛИЦА (ты)"
+modulate = Color(0.5, 0.68, 1, 1)
+
+[node name="RedName" type="Label" parent="."]
+offset_left = 832.0
+offset_top = 12.0
+offset_right = 1132.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 20
+text = "СОПЕРНИКИ"
+horizontal_alignment = 2
+modulate = Color(1, 0.55, 0.55, 1)
+
+[node name="Score" type="Label" parent="."]
+offset_left = 476.0
+offset_top = 36.0
+offset_right = 676.0
+offset_bottom = 86.0
+theme_override_font_sizes/font_size = 40
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+text = "0  :  0"
+horizontal_alignment = 1
+
+[node name="GameClock" type="Label" parent="."]
+offset_left = 496.0
+offset_top = 88.0
+offset_right = 656.0
+offset_bottom = 114.0
+theme_override_font_sizes/font_size = 22
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+text = "4:00"
+horizontal_alignment = 1
+
+[node name="ShotClock" type="Label" parent="."]
+offset_left = 1000.0
+offset_top = 96.0
+offset_right = 1132.0
+offset_bottom = 146.0
+theme_override_font_sizes/font_size = 34
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+text = "12"
+horizontal_alignment = 1
+
+[node name="ClearLabel" type="Label" parent="."]
+offset_left = 376.0
+offset_top = 466.0
+offset_right = 776.0
+offset_bottom = 496.0
+theme_override_font_sizes/font_size = 22
+text = "ВЫВЕДИ МЯЧ ЗА ДУГУ"
+horizontal_alignment = 1
+
+[node name="BlueSuper" type="Label" parent="."]
+visible = false
+offset_left = 40.0
+offset_top = 574.0
+offset_right = 340.0
+offset_bottom = 602.0
+theme_override_font_sizes/font_size = 20
+text = "СУПЕР-РЕЖИМ!"
+modulate = Color(1, 0.9, 0.3, 1)
+
+[node name="RedSuper" type="Label" parent="."]
+visible = false
+offset_left = 812.0
+offset_top = 574.0
+offset_right = 1112.0
+offset_bottom = 602.0
+theme_override_font_sizes/font_size = 20
+text = "СУПЕР-РЕЖИМ!"
+horizontal_alignment = 2
+modulate = Color(1, 0.9, 0.3, 1)
+
+[node name="BlueRespect" type="ProgressBar" parent="."]
+offset_left = 40.0
+offset_top = 604.0
+offset_right = 340.0
+offset_bottom = 624.0
+max_value = 100.0
+show_percentage = false
+
+[node name="RedRespect" type="ProgressBar" parent="."]
+offset_left = 812.0
+offset_top = 604.0
+offset_right = 1112.0
+offset_bottom = 624.0
+max_value = 100.0
+show_percentage = false
+
+[node name="Toast" type="Label" parent="."]
+offset_left = 276.0
+offset_top = 504.0
+offset_right = 876.0
+offset_bottom = 548.0
+theme_override_font_sizes/font_size = 24
+text = ""
+horizontal_alignment = 1
+
+[node name="MeterBG" type="ColorRect" parent="."]
+visible = false
+offset_left = 426.0
+offset_top = 556.0
+offset_right = 726.0
+offset_bottom = 576.0
+color = Color(0.1, 0.1, 0.12, 0.85)
+
+[node name="MeterGreen" type="ColorRect" parent="."]
+visible = false
+offset_left = 546.0
+offset_top = 556.0
+offset_right = 606.0
+offset_bottom = 576.0
+color = Color(0.3, 0.7, 0.3, 0.9)
+
+[node name="MeterFill" type="ColorRect" parent="."]
+visible = false
+offset_left = 426.0
+offset_top = 556.0
+offset_right = 426.0
+offset_bottom = 576.0
+color = Color(1, 0.65, 0.2, 0.9)
+
+[node name="MeterMarker" type="ColorRect" parent="."]
+visible = false
+offset_left = 426.0
+offset_top = 553.0
+offset_right = 429.0
+offset_bottom = 579.0
+color = Color(1, 1, 1, 1)
+
+[node name="GameOver" type="Label" parent="."]
+visible = false
+offset_left = 176.0
+offset_top = 190.0
+offset_right = 976.0
+offset_bottom = 440.0
+theme_override_font_sizes/font_size = 30
+text = ""
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Paused" type="Label" parent="."]
+visible = false
+offset_left = 476.0
+offset_top = 300.0
+offset_right = 676.0
+offset_bottom = 344.0
+theme_override_font_sizes/font_size = 40
+text = "ПАУЗА"
+horizontal_alignment = 1
+
+[node name="Controls" type="Label" parent="."]
+offset_left = 20.0
+offset_top = 626.0
+offset_right = 1000.0
+offset_bottom = 646.0
+theme_override_font_sizes/font_size = 13
+text = ""
+modulate = Color(0.8, 0.8, 0.85, 1)

@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/entities/ball.gd" id="1_ball"]
+[ext_resource type="Texture2D" path="res://assets/generated/ball_topdown.png" id="2_tex"]
+
+[node name="Ball" type="Node2D"]
+script = ExtResource("1_ball")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_tex")
+scale = Vector2(0.22, 0.22)
