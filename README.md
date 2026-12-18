@@ -22,11 +22,11 @@ Take to an outdoor half-court in fast-paced 3-on-3 streetball matches where you 
 *Active 3v3 possession on the half-court showing the score, game clock, shot clock, and player controls.*
 
 ![Second gameplay view](/jgjg/screenshot2.png)  
-*A second view of the prototype showing [ОПИШИ В 3–4 СЛОВАХ, ЧТО НА ВТОРОМ СКРИНШОТЕ, например: a shot attempt / the pause menu].*
+*A second view of the prototype showing Court overview and управление.*
 
 ## How one feature works
 
-*(Сюда вставим описание одного твоего скрипта, как только скинешь его)*
+*(там есть механика дриблинга броска финты блок данк отбор )*
 
 ## Semester 2 roadmap
 
