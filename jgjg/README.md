@@ -18,7 +18,7 @@ Take to an outdoor half-court in fast-paced 3-on-3 streetball matches where you 
 
 ## Prototype screenshots
 
-![Gameplay view on the 3x3 court](screenshot1.png)  
+![Gameplay view on the 3x3 court](screenshot.png)  
 *Active 3v3 possession on the half-court showing the score, game clock, shot clock, and player controls.*
 
 ![Second gameplay view](screenshot2.png)  
