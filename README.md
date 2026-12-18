@@ -21,7 +21,7 @@ Take to an outdoor half-court in fast-paced 3-on-3 streetball matches where you 
 ![Gameplay view on the 3x3 court](/jgjg/screenshot.png)  
 *Active 3v3 possession on the half-court showing the score, game clock, shot clock, and player controls.*
 
-![Second gameplay view](/jgjg/screenshot2.PNG)  
+![Second gameplay view](/jgjg/screenshot2.png)  
 *A second view of the prototype showing [ОПИШИ В 3–4 СЛОВАХ, ЧТО НА ВТОРОМ СКРИНШОТЕ, например: a shot attempt / the pause menu].*
 
 ## How one feature works
